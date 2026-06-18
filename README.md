@@ -7,10 +7,10 @@
 
 | Anggota | Modul |
 |---------|-------|
-| **Anggota 1** | Autentikasi (login/logout), Dashboard, Session & Middleware |
-| **Anggota 2** | CRUD Kategori, CRUD Buku (+ upload cover), CRUD Anggota |
-| **Anggota 3** | Transaksi Peminjaman, Proses Pengembalian, Update Status Terlambat |
-| **Anggota 4** | Laporan Peminjaman (filter & rekap), Export PDF |
+| **Anggota 1 - Adelyn** | Autentikasi (login/logout), Dashboard, Session & Middleware |
+| **Anggota 2 - Claudio** | CRUD Kategori, CRUD Buku (+ upload cover), CRUD Anggota |
+| **Anggota 3 - Devika** | Transaksi Peminjaman, Proses Pengembalian, Update Status Terlambat |
+| **Anggota 4 - Mediana** | Laporan Peminjaman (filter & rekap), Export PDF |
 
 ---
 
