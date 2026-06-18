@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Palette - Pojok Baca Redesign</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #f9fafb;
+            padding: 40px 20px;
+            color: #111827;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #db2777, #7e22ce);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .subtitle {
+            font-size: 1rem;
+            color: #6b7280;
+            margin-bottom: 40px;
+        }
+        
+        .palette-section {
+            margin-bottom: 50px;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #111827;
+        }
+        
+        .colors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 30px;
+        }
+        
+        .color-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,.08);
+            transition: transform .2s;
+        }
+        .color-card:hover {
+            transform: translateY(-2px);
+        }
+        .color-box {
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: .9rem;
+            transition: all .2s;
+        }
+        .color-info {
+            padding: 12px 14px;
+            background: white;
+            font-size: .8rem;
+        }
+        .color-name {
+            font-weight: 600;
+            color: #111827;
+            margin-bottom: 4px;
+        }
+        .color-code {
+            font-family: 'Courier New', monospace;
+            color: #6b7280;
+            font-size: .75rem;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,.08);
+            margin-bottom: 30px;
+        }
+        .comparison-table th {
+            background: #f3f4f6;
+            padding: 12px 16px;
+            text-align: left;
+            font-weight: 600;
+            font-size: .85rem;
+            color: #374151;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        .comparison-table td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: .85rem;
+        }
+        .comparison-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+        .color-swatch {
+            width: 40px;
+            height: 40px;
+            border-radius: 6px;
+            display: inline-block;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .highlight {
+            background: #fdf2f8;
+            border-left: 4px solid #ec4899;
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: .9rem;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .feature-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #fce7f3;
+            box-shadow: 0 2px 8px rgba(236,72,153,.08);
+        }
+        .feature-icon {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        .feature-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #111827;
+        }
+        .feature-text {
+            font-size: .85rem;
+            color: #6b7280;
+            line-height: 1.5;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            color: #6b7280;
+            font-size: .85rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎨 Pojok Baca Redesign</h1>
+    <p class="subtitle">Minimalist & Floral Design System - Pink & Purple</p>
+
+    <!-- Primary Colors -->
+    <div class="palette-section">
+        <h2 class="section-title">Warna Utama (Primary)</h2>
+        <div class="colors-grid">
+            <div class="color-card">
+                <div class="color-box" style="background: #831843;">PINK-900</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-900</div>
+                    <div class="color-code">#831843</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #9d174d;">PINK-800</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-800</div>
+                    <div class="color-code">#9d174d</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #be185d;">PINK-700</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-700</div>
+                    <div class="color-code">#be185d</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #db2777;">PINK-600</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-600</div>
+                    <div class="color-code">#db2777</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #ec4899;">PINK-500</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-500</div>
+                    <div class="color-code">#ec4899</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #f472b6;">PINK-400</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-400</div>
+                    <div class="color-code">#f472b6</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #fbcfe8; color: #111827; border: 1px solid #e5e7eb;">PINK-300</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-300</div>
+                    <div class="color-code">#fbcfe8</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #fce7f3; color: #111827; border: 1px solid #e5e7eb;">PINK-100</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-100</div>
+                    <div class="color-code">#fce7f3</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #fdf2f8; color: #111827; border: 1px solid #e5e7eb;">PINK-50</div>
+                <div class="color-info">
+                    <div class="color-name">Pink-50</div>
+                    <div class="color-code">#fdf2f8</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Secondary Colors -->
+    <div class="palette-section">
+        <h2 class="section-title">Warna Sekunder (Secondary)</h2>
+        <div class="colors-grid">
+            <div class="color-card">
+                <div class="color-box" style="background: #581c87;">PURPLE-900</div>
+                <div class="color-info">
+                    <div class="color-name">Purple-900</div>
+                    <div class="color-code">#581c87</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #6b21a8;">PURPLE-800</div>
+                <div class="color-info">
+                    <div class="color-name">Purple-800</div>
+                    <div class="color-code">#6b21a8</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #7e22ce;">PURPLE-700</div>
+                <div class="color-info">
+                    <div class="color-name">Purple-700</div>
+                    <div class="color-code">#7e22ce</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #9333ea;">PURPLE-600</div>
+                <div class="color-info">
+                    <div class="color-name">Purple-600</div>
+                    <div class="color-code">#9333ea</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #a855f7;">PURPLE-500</div>
+                <div class="color-info">
+                    <div class="color-name">Purple-500</div>
+                    <div class="color-code">#a855f7</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #c084fc;">PURPLE-400</div>
+                <div class="color-info">
+                    <div class="color-name">Purple-400</div>
+                    <div class="color-code">#c084fc</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #e9d5ff; color: #111827; border: 1px solid #e5e7eb;">PURPLE-100</div>
+                <div class="color-info">
+                    <div class="color-name">Purple-100</div>
+                    <div class="color-code">#e9d5ff</div>
+                </div>
+            </div>
+            <div class="color-card">
+                <div class="color-box" style="background: #f3e8ff; color: #111827; border: 1px solid #e5e7eb;">PURPLE-50</div>
+                <div class="color-info">
+                    <div class="color-name">Purple-50</div>
+                    <div class="color-code">#f3e8ff</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Color Usage -->
+    <div class="palette-section">
+        <h2 class="section-title">Penggunaan Warna</h2>
+        <div class="highlight">
+            ✨ <strong>Perubahan dari design lama:</strong> Semua referensi warna Teal (#0f766e) diganti dengan Pink (#ec4899), dan Amber (#f59e0b) diganti dengan Purple (#9333ea)
+        </div>
+        
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Elemen</th>
+                    <th>Warna Sebelum</th>
+                    <th>Warna Sekarang</th>
+                    <th>Penggunaan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Sidebar Brand</strong></td>
+                    <td>Teal-900 (Dark)</td>
+                    <td>White + Pink Border</td>
+                    <td>Background putih bersih dengan accent pink</td>
+                </tr>
+                <tr>
+                    <td><strong>Nav Active</strong></td>
+                    <td>Teal-600 Gradient</td>
+                    <td>Pink-100 Background</td>
+                    <td>Menu aktif dengan pink-100 background lembut</td>
+                </tr>
+                <tr>
+                    <td><strong>Buttons Primary</strong></td>
+                    <td>Teal-600 to Teal-800</td>
+                    <td>Pink-600 to Purple-700</td>
+                    <td>Gradient pink-purple modern</td>
+                </tr>
+                <tr>
+                    <td><strong>Login Page</strong></td>
+                    <td>Teal-900 Gradient</td>
+                    <td>Pink-700 to Purple-700</td>
+                    <td>Hero panel dengan floral gradient</td>
+                </tr>
+                <tr>
+                    <td><strong>Form Focus</strong></td>
+                    <td>Teal-500 Border</td>
+                    <td>Pink-500 Border + Shadow</td>
+                    <td>Pink glow saat input fokus</td>
+                </tr>
+                <tr>
+                    <td><strong>Table Hover</strong></td>
+                    <td>Teal-50 Background</td>
+                    <td>Pink-50 Background</td>
+                    <td>Soft pink highlight saat hover</td>
+                </tr>
+                <tr>
+                    <td><strong>Icons</strong></td>
+                    <td>Teal-600</td>
+                    <td>Pink-600 & Purple-600</td>
+                    <td>KPI icon backgrounds pink/purple</td>
+                </tr>
+                <tr>
+                    <td><strong>Badges</strong></td>
+                    <td>Teal-100 / Amber-100</td>
+                    <td>Pink-100 / Purple-100</td>
+                    <td>Status badge dengan warna konsisten</td>
+                </tr>
+                <tr>
+                    <td><strong>Card Borders</strong></td>
+                    <td>Gray-200</td>
+                    <td>Pink-100</td>
+                    <td>Soft pink border pada card</td>
+                </tr>
+                <tr>
+                    <td><strong>Shadows</strong></td>
+                    <td>Gray-based</td>
+                    <td>Pink-based (20% opacity)</td>
+                    <td>Shadow dengan tinting pink subtle</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Design Features -->
+    <div class="palette-section">
+        <h2 class="section-title">Fitur Desain</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <div class="feature-title">Minimalis</div>
+                <div class="feature-text">Design clean tanpa dekorasi berlebihan. Focus pada content dengan whitespace yang terukur.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🌸</div>
+                <div class="feature-title">Floral</div>
+                <div class="feature-text">Warna pink-purple natural yang lembut. Emoji bunga sebagai accent yang playful.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <div class="feature-title">Responsive</div>
+                <div class="feature-text">Design mobile-first yang sempurna di desktop, tablet, dan smartphone.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <div class="feature-title">Modern</div>
+                <div class="feature-text">Gradient subtle, border radius konsisten, shadow soft, transisi smooth.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">♿</div>
+                <div class="feature-title">Accessible</div>
+                <div class="feature-text">Color contrast yang baik, label input jelas, form error messaging obvious.</div>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <div class="feature-title">Community</div>
+                <div class="feature-text">Branding yang tepat untuk Pojok Baca RT dengan tagline "Dikelola Relawan".</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Pojok Baca - Minimalist & Floral Redesign</p>
+        <p style="margin-top: 10px; font-size: .75rem;">Made with 💖 for Community Reading Corner</p>
+    </footer>
+</div>
+
+</body>
+</html>

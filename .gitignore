@@ -1,0 +1,11 @@
+# Git Ignore untuk Proyek PerpusMini
+
+# File yang berisi password hash, 
+/generate_password.php
+
+# Folder untuk upload cover buku
+/assets/uploads/covers/*
+!/assets/uploads/covers/.gitkeep
+
+# File preview HTML (opsional)
+/preview.html
